@@ -5,4 +5,6 @@
 > 
 > **Example:**
 > 
-> `const renderer = new matrixvis.CanvasRenderer("myCanvas");`
+> ```javascript 
+> const renderer = new matrixvis.CanvasRenderer("myCanvas");
+> ```
