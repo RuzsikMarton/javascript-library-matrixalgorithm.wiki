@@ -3,6 +3,7 @@
 Matrixvis is a JavaScript library designed for creating interactive algorithm visualizations using matrices. It provides an easy way to demonstrate how matrix-based algorithms work, making it ideal for teaching and learning purposes.
 
 **Examples**
+
 You can find example implementations in the examples folder of this project. These showcase how _matrixvis_ can be used to animate various matrix-based algorithms.
 
 **Key Features**
