@@ -69,3 +69,68 @@
 **_setSteps(stepFunctions)_**
 > Defines the sequence and repetition of animation steps.
 > * **stepFunctions**: An array containing **JavaScript functions** representing animation steps.
+> 
+> To **repeat** a sequence of steps, the steps to be repeated must be **grouped into an array** inside the stepFunctions array. After this group, a **condition function** should be added instead of a regular step function. This **condition function** should return true as long as the looped steps need to continue executing.
+> Example:
+> ```javascript
+> renderer.setSteps([
+>     step1,
+>     step2,
+>     [
+>         step3,
+>         step4
+>     ], conditionFunction1
+> ]);
+> ```
+> 
+> In this example:
+> * `step1` and `step2` are executed first.
+> * Then, `step3` and `step4` are executed **repeatedly** as long as `conditionFunction1` returns true.
+> 
+> It is possible to nest repeated steps inside another loop. In this case, a new array containing the inner steps and their corresponding condition function must be placed inside the outer loop.
+> Example:
+> ```javascript
+> renderer.setSteps([
+>     step1,
+>     step2,
+>     [
+>         step3,
+>         step4,
+>         [
+>             step5, 
+>             step6
+>         ], conditionFunction2
+>     ], conditionFunction1
+> ]);
+> ```
+> A step function example:
+> ```javascript
+> const step1 = function () { 
+>     renderer.copy(renderer.get("element1"), renderer.get("element2")); 
+> };
+> ```
+> This function copies one elements "element1" to "element2", then the animation proceeds based on its return value.
+
+> [!IMPORTANT]
+> It is **important** to consider the return values of these step functions, as they determine how the animation progresses when using the ► (SingleNextStep) and ►► (NextStep) buttons:
+> 1. If a **step function does not return anything** (or returns a negative value), the animation **pauses** after executing that function.
+> 2. If a **step function returns 0**, the animation **automatically proceeds to the next step** once the current step is completed.
+> 3. If a **step function returns a positive number (>0)**, the animation **waits** for the specified number of milliseconds before continuing defined by the return value when using the ►► (NextStep) button. However, when using the ► (SingleNextStep) button, it stops immediately after execution.
+
+> [!CAUTION]
+> * All variables used in the condition functions (e.g., loop counters) must be stored in the vars property of CanvasRenderer.
+> * If variables are stored elsewhere, the backward navigation buttons (◄◄,◄) will not function correctly.
+> This structure ensures precise control over the animation flow, allowing for both sequential and looped steps in algorithm visualizations.
+
+**_compare(firstObject, secondObject)_**
+> Starts a **comparison** animation between two objects, where firstObject and the secondObject will be compared.
+> * **firstObject** and **secondObject** must be **MatrixElement** instances.
+> 
+> Example:
+> ```javascript
+> renderer.compare(renderer.get("element1"), renderer.get("element2"));
+> ```
+
+**_copy(firstObject, secondObject)_**
+
+
