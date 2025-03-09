@@ -38,4 +38,18 @@
 ***
 
 ### Methods
-**__**
+**_add(matrixData, id)_**
+> Adds a **matrix element** (MatrixElement, Matrix, etc.) to the canvas. Before adding an object, it must be created using the respective constructor.
+> * **matrixData**: A _matrixvis_ object (MatrixElement, Matrix, etc.).
+> * **id**: A string that uniquely identifies the object on the canvas. The ID is used for referencing the object later using CanvasRenderer.get.
+> 
+> Example:
+> ```javascript
+> const element = new matrixvis.MatrixElement("element", 5, true, true);
+> renderer.add(element, "element1");
+> ```
+
+> [!CAUTION]
+> Every object's ID on the renderer must be different.
+
+
