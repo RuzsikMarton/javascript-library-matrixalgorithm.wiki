@@ -46,10 +46,26 @@
 > Example:
 > ```javascript
 > const element = new matrixvis.MatrixElement("element", 5, true, true);
+> element.x = 50;
+> element.y = 75;
 > renderer.add(element, "element1");
 > ```
 
 > [!CAUTION]
 > Every object's ID on the renderer must be different.
 
+**_get(id)_**
+> Retrieves an object from the canvas by its **ID**.
+> * **id**: The ID of the object to retrieve.
+> 
+> Example:
+> ```javascript
+> renderer.get(element).value = 10;
+> ```
 
+> [!NOTE]
+> The ID was set when we added the object to the stage.
+
+**_setSteps(stepFunctions)_**
+> Defines the sequence and repetition of animation steps.
+> * **stepFunctions**: An array containing **JavaScript functions** representing animation steps.
