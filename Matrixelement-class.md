@@ -1,0 +1,4 @@
+
+***
+## Constructor:
+**CanvasRenderer (canvasId)**
