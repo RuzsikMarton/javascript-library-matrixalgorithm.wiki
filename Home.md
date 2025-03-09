@@ -1,1 +1,4 @@
-# Matrix-Based Algorithm Visualizations (matrixvis) JavaScript Library
+## Matrix-Based Algorithm Visualizations (matrixvis) JavaScript Library
+
+***
+
