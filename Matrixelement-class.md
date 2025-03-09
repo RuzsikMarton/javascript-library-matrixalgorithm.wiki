@@ -1,4 +1,4 @@
 
 ***
-## Constructor:
-**CanvasRenderer (canvasId)**
+### Constructor:
+_**CanvasRenderer (canvasId)**_
