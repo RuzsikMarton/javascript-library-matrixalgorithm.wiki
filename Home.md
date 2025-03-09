@@ -1,1 +1,1 @@
-Welcome to the javascript-library-matrixalgorithm wiki!
+# Matrix-Based Algorithm Visualizations (matrixvis) JavaScript Library
