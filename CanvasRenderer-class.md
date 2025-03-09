@@ -122,15 +122,20 @@
 > * If variables are stored elsewhere, the backward navigation buttons (◄◄,◄) will not function correctly.
 > This structure ensures precise control over the animation flow, allowing for both sequential and looped steps in algorithm visualizations.
 
-**_compare(firstObject, secondObject)_**
-> Starts a **comparison** animation between two objects, where firstObject and the secondObject will be compared.
-> * **firstObject** and **secondObject** must be **MatrixElement** instances.
+**_compare(obj1, ibj2)_**
+> Starts a **comparison** animation between two objects, where obj1 and the obj2 will be compared.
+> * **obj1** and **obj2** must be `MatrixElement` instances.
 > 
-> Example:
+> Example:  
+> The following code compares two `MatrixElement` objects.
 > ```javascript
 > renderer.compare(renderer.get("element1"), renderer.get("element2"));
 > ```
+> The following code compares two `MatrixElement` objects within a `Matrix` object.
+> ```javascript
+> renderer.compare(renderer.get("matrix").elements[0][0], renderer.get("matrix").elements[0][1]);
 
-**_copy(firstObject, secondObject)_**
+**_copy(obj1, obj2)_**
+
 
 
