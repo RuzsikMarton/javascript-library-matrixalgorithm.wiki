@@ -122,7 +122,7 @@
 > * If variables are stored elsewhere, the backward navigation buttons (◄◄,◄) will not function correctly.
 > This structure ensures precise control over the animation flow, allowing for both sequential and looped steps in algorithm visualizations.
 
-**_compare(obj1, ibj2)_**
+**_compare(obj1, obj2)_**
 > Starts a **comparison** animation between two objects, where obj1 and the obj2 will be compared.
 > * **obj1** and **obj2** must be `MatrixElement` instances.
 > 
@@ -133,9 +133,69 @@
 > ```
 > The following code compares two `MatrixElement` objects within a `Matrix` object.
 > ```javascript
-> renderer.compare(renderer.get("matrix").elements[0][0], renderer.get("matrix").elements[0][1]);
+> renderer.compare(renderer.get("matrix").elements[0][0], renderer.get("matrix").elements[1][3]);
+> ```
 
 **_copy(obj1, obj2)_**
+> Starts a copy animation, copying the value of obj1 into obj2.
+> * **obj1** and **obj2** must be `MatrixElement` instances.
+> 
+> Example:  
+> The following code copies the `MatrixElement` "element1" to the `MatrixElement` "element2".
+> ```javascript
+> renderer.copy(renderer.get("element1"), renderer.get("element2"));
+> ```
+> The following code copies the [0][0] element of `Matrix` "matrix" to the [1][3] element of the same matrix.
+> ```javascript
+> renderer.copy(renderer.get("matrix").elements[0][0], renderer.get("matrix").elements[1][3]);
+> ```
 
+**_swap(obj1, obj2)_**
+> Starts a swap animation. Swaps the values and positions of the obj1 and obj2 elements.
+> * **obj1** and **obj2** must be `MatrixElement` instances.
+> 
+> Example:  
+> The following code swaps the `MatrixElement` "element1" and the `MatrixElement` "element2".
+> ```javascript
+> renderer.swap(renderer.get("element1"), renderer.get("element2"));
+> ```
+> The following code swap the [0][0] element of `Matrix` "matrix" and the [1][3] element of the same matrix.
+> ```javascript
+> renderer.move(renderer.get("matrix").elements[0][0], renderer.get("matrix").elements[1][3]);
+> ```
 
+**_sum(obj1, obj2)_**
+> Starts a sum animation. Adds obj1’s value to obj2, animating the summation.
+> * **obj1** and **obj2** must be `MatrixElement` instances.
+> 
+> Example:  
+> The following code adds the `MatrixElement` "element1" to the `MatrixElement` "element2".
+> ```javascript
+> renderer.swap(renderer.get("element1"), renderer.get("element2"));
+> ```
+> The following code adds the [0][0] element of `Matrix` "matrix" to the [1][3] element of the same matrix.
+> ```javascript
+> renderer.move(renderer.get("matrix").elements[0][0], renderer.get("matrix").elements[1][3]);
+> ```
 
+**_move(obj1, obj2)_**
+> Starts a move animation, where moves obj1 to the position of obj2.
+> * **obj1** and **obj2** must be `MatrixElement` instances.
+> 
+> Example:  
+> The following code moves the `MatrixElement` "element1" to the `MatrixElement` "element2".
+> ```javascript
+> renderer.move(renderer.get("element1"), renderer.get("element2"));
+> ```
+> The following code moves the [0][0] element of `Matrix` "matrix" to the [1][3] element of the same matrix.
+> ```javascript
+> renderer.move(renderer.get("matrix").elements[0][0], renderer.get("matrix").elements[1][3]);
+> ```
+
+**_stopComparingAndCopying()_**
+> Stops any comparison or copying animations currently running.
+> 
+> Example:  
+> ```javascript
+> renderer.stopComparingAndCopying();
+> ```
