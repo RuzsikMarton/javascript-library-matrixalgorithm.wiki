@@ -22,7 +22,7 @@
 **_vars_**
 > Stores variables that control the animation (e.g., loop index variables). These should be stored here to ensure that the back buttons (◄◄, ◄) work properly.
 > 
-> Example: 
+> **Example:** 
 > ```javascript
 > renderer.vars.i = 0;   
 > renderer.vars.j = 0;
@@ -30,7 +30,7 @@
 **_fps_**
 > Defines the frame rate (frames per second) of the animation. The default value is **30 FPS**.
 > 
-> Example:
+> **Example:**
 > ```javascript
 > renderer.fps = 60;
 > ```
@@ -43,7 +43,7 @@
 > * **matrixData**: A _matrixvis_ object (MatrixElement, Matrix, etc.).
 > * **id**: A string that uniquely identifies the object on the canvas. The ID is used for referencing the object later using `CanvasRenderer.get`.
 > 
-> Example:
+> **Example:**
 > ```javascript
 > const element = new matrixvis.MatrixElement("element", 5, true, true);
 > element.x = 50;
@@ -58,7 +58,7 @@
 > Retrieves an object from the canvas by it's **ID**.
 > * **id**: The ID of the object to retrieve.
 > 
-> Example:
+> **Example:**
 > ```javascript
 > renderer.get("element").value = 10;
 > ```
@@ -71,7 +71,8 @@
 > * **stepFunctions**: An array containing **JavaScript functions** representing animation steps.
 > 
 > To **repeat** a sequence of steps, the steps to be repeated must be **grouped into an array** inside the stepFunctions array. After this group, a **condition function** should be added instead of a regular step function. This **condition function** should return true as long as the looped steps need to continue executing.
-> Example:
+> 
+> **Example:**
 > ```javascript
 > renderer.setSteps([
 >     step1,
@@ -126,7 +127,7 @@
 > Starts a **comparison** animation between two objects, where obj1 and the obj2 will be compared.
 > * **obj1** and **obj2** must be `MatrixElement` instances.
 > 
-> Example:  
+> **Example:**  
 > The following code compares two `MatrixElement` objects.
 > ```javascript
 > renderer.compare(renderer.get("element1"), renderer.get("element2"));
@@ -140,7 +141,7 @@
 > Starts a copy animation, copying the value of obj1 into obj2.
 > * **obj1** and **obj2** must be `MatrixElement` instances.
 > 
-> Example:  
+> **Example:**  
 > The following code copies the `MatrixElement` "element1" to the `MatrixElement` "element2".
 > ```javascript
 > renderer.copy(renderer.get("element1"), renderer.get("element2"));
@@ -154,7 +155,7 @@
 > Starts a swap animation. Swaps the values and positions of the obj1 and obj2 elements.
 > * **obj1** and **obj2** must be `MatrixElement` instances.
 > 
-> Example:  
+> **Example:**  
 > The following code swaps the `MatrixElement` "element1" and the `MatrixElement` "element2".
 > ```javascript
 > renderer.swap(renderer.get("element1"), renderer.get("element2"));
@@ -168,7 +169,7 @@
 > Starts a sum animation. Adds obj1’s value to obj2, animating the summation.
 > * **obj1** and **obj2** must be `MatrixElement` instances.
 > 
-> Example:  
+> **Example:**  
 > The following code adds the `MatrixElement` "element1" to the `MatrixElement` "element2".
 > ```javascript
 > renderer.swap(renderer.get("element1"), renderer.get("element2"));
@@ -182,7 +183,7 @@
 > Starts a move animation, where moves obj1 to the position of obj2.
 > * **obj1** and **obj2** must be `MatrixElement` instances.
 > 
-> Example:  
+> **Example:**  
 > The following code moves the `MatrixElement` "element1" to the `MatrixElement` "element2".
 > ```javascript
 > renderer.move(renderer.get("element1"), renderer.get("element2"));
@@ -195,7 +196,7 @@
 **_stopComparingAndCopying()_**
 > Stops any comparison or copying animations currently running.
 > 
-> Example:  
+> **Example:**  
 > ```javascript
 > renderer.stopComparingAndCopying();
 > ```
