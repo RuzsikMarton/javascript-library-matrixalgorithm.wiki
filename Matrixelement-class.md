@@ -4,11 +4,13 @@ The MatrixElement class represents an individual element that can be used **with
 ```javascript
 ```
 ***
-### Constructor:
+### Constructor
 _**MatrixElement (name, value)**_
 > Creates a basic `MatrixElement` with a name and an initial value. The variable created by this constructor is, by default, **not changeable** (changeable = false) and does **not display a label** (showLabel = false).
 > * **name** (string): The identifier for the element. Also, the visible name of the `MatrixElement` if showLabel is set to true.
 > * **value** (number): The initial numeric value of the variable.
+> 
+> **Example:**  
 > ```javascript
 > var element = new matrixvis.MatrixElement("a", 10);
 > element.x = 100;
@@ -26,10 +28,11 @@ _**MatrixElement (name, value, changeable)**_
 > Creates a `MatrixElement` with a name, initial value, and an optional changeable property that determines whether the user can modify the element’s value. By default, the element’s label is not displayed (showLabel = false).
 > * **name** (string): The identifier for the element. Also, the visible name of the `MatrixElement` if showLabel is set to true.
 > * **value** (number): The initial numeric value of the variable.
-> * **changeable** (boolean, optional, default: false): If true, the element’s value can be **modified by the users**. We can set the changeable property of the `MatrixElement` later to true/false;
+> **changeable** (boolean, optional, default: false): If true, the element’s value can be modified by the users. To set the changeability later, we can set the changeable property of the **MatrixElement** to false/true.
+> 
 > **Example:**   
 > ```javascript
-> var element = new matrixvis.MatrixElement("b", 20, true);
+> const element = new matrixvis.MatrixElement("b", 20, true);
 > element.x = 100;
 > element.y = 150;
 > renderer.add(element, "b");
@@ -39,3 +42,20 @@ _**MatrixElement (name, value, changeable)**_
 > [!NOTE]
 > Since showLabel is not provided in this constructor, it defaults to:
 > * **showLabel = false** → The element’s name is **not displayed** above it.
+
+
+**_MatrixElement(name, value, changeable, showLabel)_**
+> Creates a `MatrixElement` with a name, initial value, and optional properties to determine whether the element’s value can be modified and whether its label should be displayed.
+> * **name** (string): The identifier for the element. Also, the visible name of the `MatrixElement` if showLabel is set to true.
+> * **value** (number): The initial numeric value of the variable.
+> **changeable** (boolean, optional, default: false): If true, the element’s value can be modified by the users. To set the changeability later, we can set the changeable property of the `MatrixElement` to false/true.
+> showLabel (boolean, optional, default: false): If true, the element’s name is displayed above it.
+> 
+> **Example:**   
+> ```javascript
+> const element = new matrixvis.MatrixElement("c", 25, true, true);
+> element.x = 100;
+> element.y = 150;
+> renderer.add(element, "c");
+> ```
+> This creates a MatrixElement named "c" with an initial value of 30. The element can be modified by the user, and its name will be displayed above it.
