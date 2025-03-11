@@ -7,6 +7,11 @@
 
 ‎‎  ‎ ‎ ‎ ‎ ◦ [Methods][rendererm]
 ### • [MatrixElement class][element]
+‎‎  ‎ ‎ ‎ ‎ ◦ [Constructor][rendererc]
+
+‎‎  ‎ ‎ ‎ ‎ ◦ [Properties][rendererp]
+
+‎‎  ‎ ‎ ‎ ‎ ◦ [Methods][rendererm]
 ### • [Matrix class][matrix]
 ### • [MatrixCode class][code]
 ### • [MatrixButton class][button]
