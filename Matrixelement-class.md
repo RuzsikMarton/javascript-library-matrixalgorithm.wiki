@@ -74,7 +74,7 @@ _**MatrixElement (name, value, changeable)**_
 > 
 > **Example:**
 > ```javascript
-> renderer.get("A").y = 150;
+> renderer.get("a").y = 150;
 > ```
 
 **_value_**
@@ -82,7 +82,7 @@ _**MatrixElement (name, value, changeable)**_
 > 
 > **Example:**
 > ```javascript
-> renderer.get("A").value = 10;
+> renderer.get("a").value = 10;
 > ```
 
 **_minValue_**
@@ -90,7 +90,7 @@ _**MatrixElement (name, value, changeable)**_
 > 
 > **Example:**
 > ```javascript
-> renderer.get("A").minValue = 0;
+> renderer.get("a").minValue = 0;
 > ```
 
 **_maxValue_**
@@ -98,7 +98,7 @@ _**MatrixElement (name, value, changeable)**_
 > 
 > **Example:**
 > ```javascript
-> renderer.get("A").maxValue = 75;
+> renderer.get("a").maxValue = 75;
 > ```
 
 **_changeable_**
@@ -106,7 +106,7 @@ _**MatrixElement (name, value, changeable)**_
 > 
 > **Example:**
 > ```javascript
-> renderer.get("A").changeable = true;
+> renderer.get("a").changeable = true;
 > ```
 
 **_showLabel_**
@@ -114,7 +114,7 @@ _**MatrixElement (name, value, changeable)**_
 > 
 > **Example:**
 > ```javascript
-> renderer.get("A").showLabel = true;
+> renderer.get("a").showLabel = true;
 > ```
 
 **_width_**
@@ -122,7 +122,7 @@ _**MatrixElement (name, value, changeable)**_
 > 
 > **Example:**
 > ```javascript
-> renderer.get("A").width = 40;
+> renderer.get("a").width = 40;
 > ```
 
 **_height_**
@@ -130,12 +130,58 @@ _**MatrixElement (name, value, changeable)**_
 > 
 > **Example:**
 > ```javascript
-> renderer.get("A").height = 40;
+> renderer.get("a").height = 40;
 > ```
 ### Methods
 **_randomize(min, max)_**
 > Assigns a **random value** between min and max. If no values are provided, it defaults to the **predefined range** (minValue to maxValue).
-> * 
+> * _min_: the minimum of the random value.
+> * _max_: the maximum of the random value.
+> 
+> **Example:**
+> ```javascript
+> renderer.get("a").randomize(1, 50);
+> ```
+
+> [!IMPORTANT]
+> **_min_** - must be: min >= minValue.
+> 
+> **_max_** - must be: max <= maxValue.
+
+_**setSize(width, height)**_
+> Sets the width and height of the matrix element. If the provided values are outside the allowed range, they will be adjusted accordingly.
+> * _width_: the new width of the rectangle of the `MatrixElement`.
+> * _height_: the new height of the rectangle of the `MatrixElement`.
+> 
+> **Example:**
+> ```javascript
+> renderer.get("a").setSize(40, 40);
+> ```
+
+_**updateValue(value)**_
+> Changes the value of the `MatrixElement` variable.
+> * _value_: the value (number inside the rectangle) of the variable.
+> ```javascript
+> renderer.get("a").updateValue(18);
+> ```
+
+**_setDefaultColor()_**
+> Restores **default color** of the rectangle of the `MatrixElement` object. This might be useful after some operations, when the color of the rectangle was changed.
+> 
+> **Example:**
+> ```javascript
+> renderer.get("a").setDefaultColor();
+> ```
+
+**_setGreenColor()_**
+> Sets the color of the rectangle of the `MatrixElement` object to **green**. Can be useful when an element successfully completes an operation.
+> 
+> **Example:**
+> ```javascript
+> renderer.get("a").setGreenColor();
+> ```
+
+
 
 
 
