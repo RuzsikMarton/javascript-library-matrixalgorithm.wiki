@@ -1,6 +1,5 @@
 # matrixvis JS library
 ### [Home][home]
-***
 ### [CanvasRenderer class][renderer]
 ### [MatrixElement class][element]
 ### [Matrix class][matrix]
