@@ -2,7 +2,9 @@
 ### • [Home][home]
 ### • [CanvasRenderer class][renderer]
 ‎‎  ‎ ‎ ‎ ‎ ◦ [Constructor][rendererc]
+
 ‎‎  ‎ ‎ ‎ ‎ ◦ [Properties][rendererp]
+
 ‎‎  ‎ ‎ ‎ ‎ ◦ [Methods][rendererm]
 ### • [MatrixElement class][element]
 ### • [Matrix class][matrix]
