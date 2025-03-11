@@ -1,8 +1,6 @@
 # matrixvis JS library
 ### [Home][home]
-
 ***
-
 ### [CanvasRenderer class][renderer]
 ### [MatrixElement class][element]
 ### [Matrix class][matrix]
@@ -13,5 +11,5 @@
 [renderer]:https://github.com/RuzsikMarton/javascript-library-matrixalgorithm/wiki/CanvasRenderer-class
 [element]:https://github.com/RuzsikMarton/javascript-library-matrixalgorithm/wiki/MatrixElement-class
 [matrix]:https://github.com/RuzsikMarton/javascript-library-matrixalgorithm/wiki/Matrix-class
-[code]:
+[code]:https://github.com/RuzsikMarton/javascript-library-matrixalgorithm/wiki/MatricCode-class
 [button]:
