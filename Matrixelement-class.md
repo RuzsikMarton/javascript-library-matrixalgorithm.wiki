@@ -161,6 +161,8 @@ _**setSize(width, height)**_
 _**updateValue(value)**_
 > Changes the value of the `MatrixElement` variable.
 > * _value_: the value (number inside the rectangle) of the variable.
+> 
+> **Example:**
 > ```javascript
 > renderer.get("a").updateValue(18);
 > ```
