@@ -7,7 +7,7 @@
 ### * [MatrixButton class][button]
 
 [home]:https://github.com/RuzsikMarton/javascript-library-matrixalgorithm/wiki
-[renderer]:
+[renderer]:https://github.com/RuzsikMarton/javascript-library-matrixalgorithm/wiki/CanvasRenderer-class
 [element]:
 [matrix]:
 [code]:
