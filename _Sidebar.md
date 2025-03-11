@@ -6,7 +6,7 @@
 * [MatrixCode class][code]
 * [MatrixButton class][button]
 
-[home]:
+[home]:https://github.com/RuzsikMarton/javascript-library-matrixalgorithm/wiki
 [renderer]:
 [element]:
 [matrix]:
