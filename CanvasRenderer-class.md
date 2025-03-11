@@ -4,7 +4,7 @@
 ### Constructor
 **_CanvasRenderer (canvasId)_**
 > Before creating any other objects, we must initialize a CanvasRenderer instance. Other matrix elements will later be added to this CanvasRenderer.
-> * canvasId: The ID of the HTML <canvas> element where the visualization will be drawn.
+> * _canvasId_: The ID of the HTML <canvas> element where the visualization will be drawn.
 > 
 > **Example:**
 > 
@@ -40,8 +40,8 @@
 ### Methods
 **_add(matrixData, id)_**
 > Adds a **matrix element** (MatrixElement, Matrix, etc.) to the canvas. Before adding an object, it must be created using the respective constructor.
-> * **matrixData**: A _matrixvis_ object (MatrixElement, Matrix, etc.).
-> * **id**: A string that uniquely identifies the object on the canvas. The ID is used for referencing the object later using `CanvasRenderer.get`.
+> * _matrixData_: A _matrixvis_ object (MatrixElement, Matrix, etc.).
+> * _id_: A string that uniquely identifies the object on the canvas. The ID is used for referencing the object later using `CanvasRenderer.get`.
 > 
 > **Example:**
 > ```javascript
@@ -56,7 +56,7 @@
 
 **_get(id)_**
 > Retrieves an object from the canvas by it's **ID**.
-> * **id**: The ID of the object to retrieve.
+> * _id_: The ID of the object to retrieve.
 > 
 > **Example:**
 > ```javascript
@@ -68,7 +68,7 @@
 
 **_setSteps(stepFunctions)_**
 > Defines the sequence and repetition of animation steps.
-> * **stepFunctions**: An array containing **JavaScript functions** representing animation steps.
+> * _stepFunctions_: An array containing **JavaScript functions** representing animation steps.
 > 
 > To **repeat** a sequence of steps, the steps to be repeated must be **grouped into an array** inside the stepFunctions array. After this group, a **condition function** should be added instead of a regular step function. This **condition function** should return true as long as the looped steps need to continue executing.
 > 
@@ -125,7 +125,7 @@
 
 **_compare(obj1, obj2)_**
 > Starts a **comparison** animation between two objects, where obj1 and the obj2 will be compared.
-> * **obj1** and **obj2** must be `MatrixElement` instances.
+> * _obj1_ and _obj2_ must be `MatrixElement` instances.
 > 
 > **Example:**  
 > The following code compares two `MatrixElement` objects.
@@ -139,7 +139,7 @@
 
 **_copy(obj1, obj2)_**
 > Starts a copy animation, copying the value of obj1 into obj2.
-> * **obj1** and **obj2** must be `MatrixElement` instances.
+> * _obj1_ and _obj2_ must be `MatrixElement` instances.
 > 
 > **Example:**  
 > The following code copies the `MatrixElement` "element1" to the `MatrixElement` "element2".
@@ -153,7 +153,7 @@
 
 **_swap(obj1, obj2)_**
 > Starts a swap animation. Swaps the values and positions of the obj1 and obj2 elements.
-> * **obj1** and **obj2** must be `MatrixElement` instances.
+> * _obj1_ and _obj2_ must be `MatrixElement` instances.
 > 
 > **Example:**  
 > The following code swaps the `MatrixElement` "element1" and the `MatrixElement` "element2".
@@ -167,7 +167,7 @@
 
 **_sum(obj1, obj2)_**
 > Starts a sum animation. Adds obj1’s value to obj2, animating the summation.
-> * **obj1** and **obj2** must be `MatrixElement` instances.
+> * _obj1_ and _obj2_ must be `MatrixElement` instances.
 > 
 > **Example:**  
 > The following code adds the `MatrixElement` "element1" to the `MatrixElement` "element2".
@@ -181,7 +181,7 @@
 
 **_move(obj1, obj2)_**
 > Starts a move animation, where moves obj1 to the position of obj2.
-> * **obj1** and **obj2** must be `MatrixElement` instances.
+> * _obj1_ and _obj2_ must be `MatrixElement` instances.
 > 
 > **Example:**  
 > The following code moves the `MatrixElement` "element1" to the `MatrixElement` "element2".
