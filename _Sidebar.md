@@ -1,7 +1,9 @@
 # matrixvis JS library
 ### • [Home][home]
 ### • [CanvasRenderer class][renderer]
-‎‎  ‎ ‎ ‎ ‎ ◦ [Constructor][con]
+‎‎  ‎ ‎ ‎ ‎ ◦ [Constructor][rendererc]
+‎‎  ‎ ‎ ‎ ‎ ◦ [Properties][rendererp]
+‎‎  ‎ ‎ ‎ ‎ ◦ [Methods][rendererm]
 ### • [MatrixElement class][element]
 ### • [Matrix class][matrix]
 ### • [MatrixCode class][code]
@@ -9,8 +11,10 @@
 
 [home]:https://github.com/RuzsikMarton/javascript-library-matrixalgorithm/wiki
 [renderer]:https://github.com/RuzsikMarton/javascript-library-matrixalgorithm/wiki/CanvasRenderer-class
+[rendererc]:https://github.com/RuzsikMarton/javascript-library-matrixalgorithm/wiki/CanvasRenderer-class#constructor
+[rendererp]:https://github.com/RuzsikMarton/javascript-library-matrixalgorithm/wiki/CanvasRenderer-class#properties
+[rendererm]:https://github.com/RuzsikMarton/javascript-library-matrixalgorithm/wiki/CanvasRenderer-class#methods
 [element]:https://github.com/RuzsikMarton/javascript-library-matrixalgorithm/wiki/MatrixElement-class
 [matrix]:https://github.com/RuzsikMarton/javascript-library-matrixalgorithm/wiki/Matrix-class
 [code]:https://github.com/RuzsikMarton/javascript-library-matrixalgorithm/wiki/MatricCode-class
 [button]:https://github.com/RuzsikMarton/javascript-library-matrixalgorithm/wiki/MatrixButton-class
-[con]:https://github.com/RuzsikMarton/javascript-library-matrixalgorithm/wiki/CanvasRenderer-class#constructor
