@@ -13,6 +13,11 @@
 
 ‎‎  ‎ ‎ ‎ ‎ ◦ [Methods][elementm]
 ### • [Matrix class][matrix]
+‎‎  ‎ ‎ ‎ ‎ ◦ [Constructor][elementc]
+
+‎‎  ‎ ‎ ‎ ‎ ◦ [Properties][elementp]
+
+‎‎  ‎ ‎ ‎ ‎ ◦ [Methods][elementm]
 ### • [MatrixCode class][code]
 ### • [MatrixButton class][button]
 
