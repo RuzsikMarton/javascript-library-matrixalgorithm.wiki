@@ -12,4 +12,4 @@
 [element]:https://github.com/RuzsikMarton/javascript-library-matrixalgorithm/wiki/MatrixElement-class
 [matrix]:https://github.com/RuzsikMarton/javascript-library-matrixalgorithm/wiki/Matrix-class
 [code]:https://github.com/RuzsikMarton/javascript-library-matrixalgorithm/wiki/MatricCode-class
-[button]:
+[button]:https://github.com/RuzsikMarton/javascript-library-matrixalgorithm/wiki/MatrixButton-class
