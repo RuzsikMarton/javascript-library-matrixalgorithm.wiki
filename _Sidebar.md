@@ -8,7 +8,7 @@
 
 [home]:https://github.com/RuzsikMarton/javascript-library-matrixalgorithm/wiki
 [renderer]:https://github.com/RuzsikMarton/javascript-library-matrixalgorithm/wiki/CanvasRenderer-class
-[element]:
+[element]:https://github.com/RuzsikMarton/javascript-library-matrixalgorithm/wiki/MatrixElement-class
 [matrix]:
 [code]:
 [button]:
