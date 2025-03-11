@@ -1,4 +1,4 @@
-# matrixvis JS library
+# Wiki Pages
 ### • [Home][home]
 ### • [CanvasRenderer class][renderer]
 ‎‎  ‎ ‎ ‎ ‎ ◦ [Constructor][rendererc]
