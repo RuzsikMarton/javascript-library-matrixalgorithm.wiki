@@ -12,7 +12,7 @@ _**MatrixElement (name, value)**_
 > 
 > **Example:**  
 > ```javascript
-> var element = new matrixvis.MatrixElement("a", 10);
+> const element = new matrixvis.MatrixElement("a", 10);
 > element.x = 100;
 > element.y = 150;
 > renderer.add(element, "a");
