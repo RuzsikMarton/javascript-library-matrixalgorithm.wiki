@@ -19,3 +19,26 @@ _**MatrixCode(code)**_
 > ];
 > const codeBlock = new matrixvis.MatrixCode(codeLines);
 > ```
+> This creates a `MatrixCode` object containing five lines of JavaScript code.
+
+> [!NOTE]
+> Instead of defining codeLines separately, you can assign the array directly when creating the object:
+> ```javascript
+> const codeBlock = new matrixvis.MatrixCode([
+>     "for (let i = 0; i < n; i++) {",
+>     "    for (let j = 0; j < m; j++) {",
+>     "        matrix[i][j] = i + j;",
+>     "    }",
+>     "}"
+> ]);
+> ```
+
+### Properties
+_**x**_
+
+_**y**_
+
+**_code_**
+
+**_selected_**
+
