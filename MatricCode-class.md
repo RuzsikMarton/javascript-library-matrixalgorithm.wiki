@@ -17,14 +17,14 @@ _**MatrixCode(code)**_
 >     "    }",
 >     "}"
 > ];
-> const codeBlock = new matrixvis.MatrixCode(codeLines);
+> const code = new matrixvis.MatrixCode(codeLines);
 > ```
 > This creates a `MatrixCode` object containing five lines of JavaScript code.
 
 > [!NOTE]
 > Instead of defining codeLines separately, you can assign the array directly when creating the object:
 > ```javascript
-> const codeBlock = new matrixvis.MatrixCode([
+> const code = new matrixvis.MatrixCode([
 >     "for (let i = 0; i < n; i++) {",
 >     "    for (let j = 0; j < m; j++) {",
 >     "        matrix[i][j] = i + j;",
@@ -35,10 +35,34 @@ _**MatrixCode(code)**_
 
 ### Properties
 _**x**_
+> Defines the X coordinate of the `MatrixCode` on the canvas. 
+> 
+> **Example:**
+> ```javascript
+> renderer.get("code").x = 400;
+> ```
 
 _**y**_
+> Defines the Y coordinate of the `MatrixCode` on the canvas. 
+> 
+> **Example:**
+> ```javascript
+> renderer.get("code").y = 100;
+> ```
 
 **_code_**
+> Stores an **array** of source code or pseudocode lines to be displayed. The lines are indexed from 0.
+> 
+> **Example:**
+> ```javascript
+> renderer.get("code").code[1] = "    for (let j = 0; j < m; j++) {";
+> ```
 
 **_selected_**
-
+> Stores an **array of indexes** representing the currently highlighted lines.  If this property is an **empty array ([])**, no lines will be highlighted.
+> 
+> **Example:**
+> ```javascript
+> renderer.get("code").selected = [1];
+> ```
+> If _selected_ = [1, 3], then lines 2 and 4 will be highlighted.
