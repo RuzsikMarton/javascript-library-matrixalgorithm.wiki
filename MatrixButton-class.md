@@ -1,4 +1,6 @@
 
+<img width="100" alt="Screenshot 2025-03-14 at 17 19 37" src="https://github.com/user-attachments/assets/95611e60-21a0-4613-b9ed-753551cbb00b" />
+
 ***
 The `MatrixButton` class represents an **interactive button** that can be used within matrix-based visualizations. It allows users to trigger actions when clicked and provides **visual feedback** based on its state (enabled, disabled, or hovered).
 ***
