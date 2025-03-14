@@ -1,4 +1,6 @@
 
+<img width="265" alt="Screenshot 2025-03-14 at 17 18 22" src="https://github.com/user-attachments/assets/70ba122b-5147-4034-a9eb-d2e18b233786" />
+
 ***
 
 The `MatrixCode` class is used to **display and highlight lines of code** alongside matrix-based algorithm visualizations. It allows for **syntax highlighting** and step-by-step execution visualization by selecting specific lines of code.
