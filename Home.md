@@ -17,4 +17,4 @@ You can find example implementations in the examples folder of this project. The
 
 * [[CanvasRenderer|https://github.com/RuzsikMarton/javascript-library-matrixalgorithm/wiki/CanvasRenderer-class]] - The core rendering class. Each animation must have a CanvasRenderer, which is linked to an HTML <canvas> element. Everything visible in the animation is drawn on this CanvasRenderer, including matrices and controls. The control panel is automatically shown on the bottom of the CanvasRenderer. Other elements (Matrix, MatrixElement, MatrixButton, MatrixCode) need to be added to the Stage by the creator of the animation.
 
-* [[MatrixElement|https://github.com/RuzsikMarton/javascript-library-matrixalgorithm/wiki/MatrixElement-class]] - 
+* [[MatrixElement|https://github.com/RuzsikMarton/javascript-library-matrixalgorithm/wiki/MatrixElement-class]] - Represents an individual element in a matrix. Each MatrixElement holds a numeric value and can be moved, copied, compared, or modified during animations. It can also be used as a standalone variable block outside a matrix.
