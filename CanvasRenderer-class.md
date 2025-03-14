@@ -3,7 +3,7 @@
 
 ### Constructor
 **_CanvasRenderer (canvasId)_**
-> Before creating any other objects, we must initialize a CanvasRenderer instance. Other matrix elements will later be added to this CanvasRenderer.
+> Before creating any other objects, we must initialize a `CanvasRenderer` instance. Other matrix elements will later be added to this CanvasRenderer.
 > * _canvasId_: The ID of the HTML <canvas> element where the visualization will be drawn.
 > 
 > **Example:**
