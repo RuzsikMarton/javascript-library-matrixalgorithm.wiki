@@ -1,4 +1,6 @@
 
+<img width="100" alt="Screenshot 2025-03-14 at 17 16 27" src="https://github.com/user-attachments/assets/a9ad2ca6-8c00-48e3-ba20-df45a17ba195" />
+
 ***
 The MatrixElement class represents an individual element that can be used **within a matrix** or as an **independent variable block**. MatrixElement objects can be modified, moved, copied, compared, and highlighted during animations, making them useful for representing both matrix elements and standalone variables in visualizations. For example:
 ```javascript
