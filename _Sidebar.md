@@ -13,11 +13,11 @@
 
 ‎‎  ‎ ‎ ‎ ‎ ◦ [Methods][elementm]
 ### • [Matrix class][matrix]
-‎‎  ‎ ‎ ‎ ‎ ◦ [Constructor][elementc]
+‎‎  ‎ ‎ ‎ ‎ ◦ [Constructor][matrixc]
 
-‎‎  ‎ ‎ ‎ ‎ ◦ [Properties][elementp]
+‎‎  ‎ ‎ ‎ ‎ ◦ [Properties][matrixp]
 
-‎‎  ‎ ‎ ‎ ‎ ◦ [Methods][elementm]
+‎‎  ‎ ‎ ‎ ‎ ◦ [Methods][matrixm]
 ### • [MatrixCode class][code]
 ### • [MatrixButton class][button]
 
@@ -26,10 +26,16 @@
 [rendererc]:https://github.com/RuzsikMarton/javascript-library-matrixalgorithm/wiki/CanvasRenderer-class#constructor
 [rendererp]:https://github.com/RuzsikMarton/javascript-library-matrixalgorithm/wiki/CanvasRenderer-class#properties
 [rendererm]:https://github.com/RuzsikMarton/javascript-library-matrixalgorithm/wiki/CanvasRenderer-class#methods
+
 [element]:https://github.com/RuzsikMarton/javascript-library-matrixalgorithm/wiki/MatrixElement-class
 [elementc]:https://github.com/RuzsikMarton/javascript-library-matrixalgorithm/wiki/MatrixElement-class#constructor
 [elementp]:https://github.com/RuzsikMarton/javascript-library-matrixalgorithm/wiki/MatrixElement-class#properties
 [elementm]:https://github.com/RuzsikMarton/javascript-library-matrixalgorithm/wiki/MatrixElement-class#methods
+
 [matrix]:https://github.com/RuzsikMarton/javascript-library-matrixalgorithm/wiki/Matrix-class
+[matrixc]:https://github.com/RuzsikMarton/javascript-library-matrixalgorithm/wiki/Matrix-class#constructor
+[matrixp]:https://github.com/RuzsikMarton/javascript-library-matrixalgorithm/wiki/Matrix-class#properties
+[matrixm]:https://github.com/RuzsikMarton/javascript-library-matrixalgorithm/wiki/Matrix-class#methods
+
 [code]:https://github.com/RuzsikMarton/javascript-library-matrixalgorithm/wiki/MatricCode-class
 [button]:https://github.com/RuzsikMarton/javascript-library-matrixalgorithm/wiki/MatrixButton-class
