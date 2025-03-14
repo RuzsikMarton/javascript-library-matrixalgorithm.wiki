@@ -1,4 +1,6 @@
 
+<img width="200" alt="Screenshot 2025-03-14 at 17 17 31" src="https://github.com/user-attachments/assets/1a005363-fc96-403b-892a-b0ad15132a73" />
+
 ***
 A `Matrix` is a **2D array** of `MatrixElement` objects. It provides functionality to display, manipulate, and highlight individual matrix elements, as well as manage indexing, looping, and size adjustments. Each element can be accessed using **row and column indexes** in square brackets (matrix.elements[row][col]). Once an individual element is accessed, you can use all the **properties and methods** of the `MatrixElement` object.
 ```javascript
