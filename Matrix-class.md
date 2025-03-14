@@ -137,7 +137,7 @@ _**setColIndexes(name, value, position)**_
 > To move the index to a different column, call this method again with the same name but a different value.
 > * _name_ (string): The name of the index variable (e.g., "i", "j", "row1"). The name should be at most 3 characters long for proper display.
 > * _value_ (number): The column index where the variable should be placed (-1 ≤ value ≤ number of rows).
-> * `position` (number, optional, default: -1): The position offset for handling multiple indexes at the same column.
+> * _position_ (number, _optional_, default: -1): The position offset for handling multiple indexes at the same column.
 > 
 > **Example:**
 > ```javascript
@@ -160,4 +160,50 @@ _**deleteAllIndexes()**_
 > ```javascript
 > renderer.get("A").deleteAllIndexes();
 > ```
+
+_**setRowLoopMarkers(name, from, to, backward)**_
+> Marks a looping operation for rows, indicating the start (from) and end (to) points.
+> * _name_ (string): The identifier for the loop marker, the name of the index variable.
+> * _from_ (number): The starting row index.
+> * _to_ (number): The ending row index.
+> * _backward_ (boolean, _optional_, default: false): If true, the loop runs backward instead of forward.
+> 
+> **Example:**
+> ```javascript
+> renderer.get("A").setRowLoopMarkers("i", 0, 2, true);
+> ```
+
+_**setColLoopMarkers(name, from, to, backward)**_
+> Marks a looping operation for cols, indicating the start (from) and end (to) points.
+> * _name_ (string): The identifier for the loop marker, the name of the index variable.
+> * _from_ (number): The starting col index.
+> * _to_ (number): The ending col index.
+> * _backward_ (boolean, _optional_, default: false): If true, the loop runs backward instead of forward.
+> 
+> **Example:**
+> ```javascript
+> renderer.get("A").setCowLoopMarkers("j", 0, 3, true);
+> ```
+
+_**deleteLoopMarkers(name)**_
+> **Removes** row and column loop markers for the given name.
+> * _name_ (string): The name of the loop marker to remove.
+> 
+> **Example:**
+> ```javascript
+> renderer.get("A").deleteLoopMarkers("i");
+> ```
+
+_**setSize(width, height)**_
+> Sets the **width** and **height** for all `MatrixElement` objects inside the matrix.
+> * _width_ (number): The new width for all elements.
+> * _height_ (number): The new height for all elements.
+> 
+> The method ensures that width and height remain within valid size constraints.
+> 
+> **Example:**
+> ```javascript
+> renderer.get("A").setSize(40, 40);
+> ```
+
 
