@@ -128,7 +128,7 @@ _**setRowIndexes(name, value, position)**_
 > To move the index to a different row, call this method again with the same name but a different value.
 > * _name_ (string): The name of the index variable (e.g., "i", "j", "row1"). The name should be at most 3 characters long for proper display.
 > * _value_ (number): The row index where the variable should be placed (-1 ≤ value ≤ number of rows).
-> * `position` (number, optional, default: -1): The position offset for handling multiple indexes at the same row.
+> * _position_ (number, optional, default: -1): The position offset for handling multiple indexes at the same row.
 > 
 > **Example:**
 > ```javascript
