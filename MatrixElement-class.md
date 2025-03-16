@@ -4,7 +4,12 @@
 ***
 The MatrixElement class represents an individual element that can be used **within a matrix** or as an **independent variable block**. MatrixElement objects can be modified, moved, copied, compared, and highlighted during animations, making them useful for representing both matrix elements and standalone variables in visualizations. For example:
 ```javascript
-renderer.get()
+renderer.get("variable").value = 5;
+renderer.get("variable").randomize(0,10);
+renderer.get("variable").changeable = true;
+renderer.get("variable").setYellowColor();
+renderer.get("variable").changeable = false;
+renderer.get("variable").setDefaultColor();
 ```
 ***
 ### Constructor
