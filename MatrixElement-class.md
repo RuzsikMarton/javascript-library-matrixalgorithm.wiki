@@ -70,7 +70,7 @@ _**MatrixElement (name, value, changeable)**_
 
 ### Properties
 **_x_**
-> Defines the **X coordinate** of the `MatrixElement` on the canvas. The element is **centered** around this point.
+> Defines the **X coordinate** of the `MatrixElement` on the canvas. The element is **centered** around this point. In the image above, this position is marked by a red cross, indicating the exact horizontal placement of the element.
 > 
 > **Example:**
 > ```javascript
@@ -78,7 +78,7 @@ _**MatrixElement (name, value, changeable)**_
 > ```
 
 **_y_**
-> Defines the **Y coordinate** of the `MatrixElement` on the canvas. The element is **centered** around this point.
+> Defines the **Y coordinate** of the `MatrixElement` on the canvas. The element is **centered** around this point. Like x, its position is marked by a red cross in the image above, showing the exact vertical placement of the element.
 > 
 > **Example:**
 > ```javascript
