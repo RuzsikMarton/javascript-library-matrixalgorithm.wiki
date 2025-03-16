@@ -37,7 +37,7 @@ _**MatrixCode(code)**_
 
 ### Properties
 _**x**_
-> Defines the X coordinate of the `MatrixCode` on the canvas. 
+> Defines the X coordinate of the `MatrixCode` on the canvas. Registration point is marked by the red cross in the image above.
 > 
 > **Example:**
 > ```javascript
@@ -45,7 +45,7 @@ _**x**_
 > ```
 
 _**y**_
-> Defines the Y coordinate of the `MatrixCode` on the canvas. 
+> Defines the Y coordinate of the `MatrixCode` on the canvas. Registration point is marked by the red cross in the image above.
 > 
 > **Example:**
 > ```javascript
