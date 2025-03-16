@@ -210,7 +210,7 @@ _**setSize(width, height)**_
 
 **_setMinValue(value)_**
 > Sets the minimum allowed value for all elements in the matrix.
-> _value_ (number): The new minimum value for each matrix element.
+> * _value_ (number): The new minimum value for each matrix element.
 > 
 > **Example:**
 > ```javascript
@@ -220,7 +220,7 @@ _**setSize(width, height)**_
 
 **_setMaxValue(value)_**
 > Sets the maximum allowed value for all elements in the matrix.
-> _value_ (number): The new maximum value for each matrix element.
+> * _value_ (number): The new maximum value for each matrix element.
 > 
 > **Example:**
 > ```javascript
