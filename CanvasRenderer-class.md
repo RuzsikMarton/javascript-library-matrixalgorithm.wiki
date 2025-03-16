@@ -162,9 +162,9 @@
 > ```javascript
 > renderer.swap(renderer.get("element1"), renderer.get("element2"));
 > ```
-> The following code swap the [0][0] element of `Matrix` "matrix" and the [1][3] element of the same matrix.
+> The following code swaps the [0][0] element of `Matrix` "matrix" and the [1][3] element of the same matrix.
 > ```javascript
-> renderer.move(renderer.get("matrix").elements[0][0], renderer.get("matrix").elements[1][3]);
+> renderer.swap(renderer.get("matrix").elements[0][0], renderer.get("matrix").elements[1][3]);
 > ```
 
 **_sum(obj1, obj2)_**
@@ -174,11 +174,11 @@
 > **Example:**  
 > The following code adds the `MatrixElement` "element1" to the `MatrixElement` "element2".
 > ```javascript
-> renderer.swap(renderer.get("element1"), renderer.get("element2"));
+> renderer.sum(renderer.get("element1"), renderer.get("element2"));
 > ```
 > The following code adds the [0][0] element of `Matrix` "matrix" to the [1][3] element of the same matrix.
 > ```javascript
-> renderer.move(renderer.get("matrix").elements[0][0], renderer.get("matrix").elements[1][3]);
+> renderer.sum(renderer.get("matrix").elements[0][0], renderer.get("matrix").elements[1][3]);
 > ```
 
 **_move(obj1, obj2)_**
