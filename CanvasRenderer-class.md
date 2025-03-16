@@ -112,7 +112,7 @@
 >     renderer.copy(renderer.get("element1"), renderer.get("element2")); 
 > };
 > ```
-> This function copies one elements "element1" to "element2", then the animation proceeds based on its return value.
+> This function copies one element, "element1" to "element2", then the animation proceeds based on its return value.
 
 > [!IMPORTANT]
 > It is **important** to consider the return values of these step functions, as they determine how the animation progresses when using the ► (SingleNextStep) and ►► (NextStep) buttons:
