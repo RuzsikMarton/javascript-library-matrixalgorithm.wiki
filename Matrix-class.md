@@ -208,4 +208,25 @@ _**setSize(width, height)**_
 > renderer.get("A").setSize(40, 40);
 > ```
 
+**_setMinValue(value)_**
+> Sets the minimum allowed value for all elements in the matrix.
+> _value_ (number): The new minimum value for each matrix element.
+> 
+> **Example:**
+> ```javascript
+> renderer.get("A").setMinValue(0);
+> ```
+> This ensures that no matrix element can have a value **lower** than 0.
+
+**_setMaxValue(value)_**
+> Sets the maximum allowed value for all elements in the matrix.
+> _value_ (number): The new maximum value for each matrix element.
+> 
+> **Example:**
+> ```javascript
+> renderer.get("A").setMaxValue(100);
+> ```
+> This ensures that no matrix element can have a value **higher** than 100.
+
+
 
