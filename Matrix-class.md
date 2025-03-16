@@ -63,7 +63,7 @@ _**Matrix (name, values, changeable)**_
 
 ### Properties
 **_x_**
-> Defines the **X coordinate** of the `Matrix` on the canvas. This determines the **horizontal position** of the matrix.
+> Defines the **X coordinate** of the `Matrix` on the canvas. This determines the **horizontal position** of the matrix. The registration point of the matrix is at the center of the [0][0] element, marked by a red cross in the image above.
 > 
 > **Example:**
 > ```javascript
@@ -71,7 +71,7 @@ _**Matrix (name, values, changeable)**_
 > ```
 
 **_y_**
-> Defines the **Y coordinate** of the `Matrix` on the canvas. This determines the **vertical position** of the matrix.
+> Defines the **Y coordinate** of the `Matrix` on the canvas. This determines the **vertical position** of the matrix. The registration point of the matrix is at the center of the [0][0] element, marked by a red cross in the image above.
 > 
 > **Example:**
 > ```javascript
