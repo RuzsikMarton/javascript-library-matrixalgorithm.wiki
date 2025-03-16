@@ -193,6 +193,7 @@ _**updateValue(value)**_
 
 **_setYellowColor()_**
 > Sets the color of the rectangle of the `MatrixElement` object to **yellow**. This method is useful for highlighting either a specific element in the matrix or even a variable.
+> 
 > **Example:**
 > ```javascript
 > renderer.get("a").setYellowColor();
