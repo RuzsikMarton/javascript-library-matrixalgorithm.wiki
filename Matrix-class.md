@@ -138,7 +138,7 @@ _**setColIndexes(name, value, position)**_
 > Creates a visual representation of an index variable for columns in the matrix. The index variable will appear as a circle above the column.
 > To move the index to a different column, call this method again with the same name but a different value.
 > * _name_ (string): The name of the index variable (e.g., "i", "j", "row1"). The name should be at most 3 characters long for proper display.
-> * _value_ (number): The column index where the variable should be placed (-1 ≤ value ≤ number of rows).
+> * _value_ (number): The column index where the variable should be placed (-1 ≤ value ≤ number of cols).
 > * _position_ (number, _optional_, default: -1): The position offset for handling multiple indexes at the same column.
 > 
 > **Example:**
