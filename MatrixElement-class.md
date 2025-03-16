@@ -185,6 +185,14 @@ _**updateValue(value)**_
 > renderer.get("a").setGreenColor();
 > ```
 
+**_setYellowColor()_**
+> Sets the color of the rectangle of the `MatrixElement` object to **yellow**. Can be useful when we want to highlight the element.
+> 
+> **Example:**
+> ```javascript
+> renderer.get("a").setYellowColor();
+> ```
+
 
 
 
