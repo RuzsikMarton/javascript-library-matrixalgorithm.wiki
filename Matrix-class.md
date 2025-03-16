@@ -84,7 +84,7 @@ _**Matrix (name, values, changeable)**_
 > **Example:**
 > ```javascript
 > const r = renderer.get("A").rows;
-> console.log(renderer.get("A").rows);
+> console.log(r);
 > ```
 
 > [!CAUTION]
@@ -96,7 +96,7 @@ _**Matrix (name, values, changeable)**_
 > **Example:**
 > ```javascript
 > const c = renderer.get("A").cols;
-> console.log(renderer.get("A").cols);
+> console.log(c);
 > ```
 
 > [!CAUTION]
