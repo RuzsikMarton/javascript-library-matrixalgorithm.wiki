@@ -37,6 +37,14 @@
 > renderer.fps = 60;
 > ```
 
+**_time_**
+> Defines the frame rate (frames per second) of the animation. The default value is **30 FPS**.
+> 
+> **Example:**
+> ```javascript
+> renderer.time = 600;
+> ```
+
 ***
 
 ### Methods
