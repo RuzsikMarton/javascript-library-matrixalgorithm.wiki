@@ -38,7 +38,7 @@
 > ```
 
 **_time_**
-> Defines the maximum duration for animations in milliseconds. The default value is **1000 ms (1 second)**. Lower values make animations faster, while higher values slow them down. It is also used to calculate animation timing based on the distance between elements.
+> Defines the maximum duration for animations in milliseconds. The default value is **1000 ms (1 second)**. **Lower values** make animations **faster**, while **higher values slow them down**. It is also used to calculate animation timing based on the distance between elements.
 > 
 > **Example:**
 > ```javascript
