@@ -38,7 +38,7 @@
 > ```
 
 **_time_**
-> Defines the frame rate (frames per second) of the animation. The default value is **30 FPS**.
+> Defines the frame rate (frames per second) of the animation. The default value is **1000 (1 sec)**.
 > 
 > **Example:**
 > ```javascript
