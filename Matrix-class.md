@@ -102,12 +102,20 @@ _**Matrix (name, values, changeable)**_
 > [!CAUTION]
 > This property is only for reading, **DO NOT change** the value of this property!
 
-**_showIndexes_**
-> If true (default value), row and column indexes are displayed alongside the matrix elements. The gray index numbers are shown on top and on the left of the `Matrix`. By setting this property to false, the gray numbers will be hidden.
+**_showRowIndexes_**
+> If true (default value), row indexes are displayed alongside the matrix elements. The gray index numbers are shown on the left of the `Matrix`. By setting this property to false, the gray numbers will be hidden.
 > 
 > **Example:**
 > ```javascript
-> renderer.get("A").showIndexes = false;
+> renderer.get("A").showRowIndexes = false;
+> ```
+
+**_showColIndexes_**
+> If true (default value), column indexes are displayed alongside the matrix elements. The gray index numbers are shown on top of the `Matrix`. By setting this property to false, the gray numbers will be hidden.
+> 
+> **Example:**
+> ```javascript
+> renderer.get("A").showColIndexes = false;
 > ```
 
 ### Methods
